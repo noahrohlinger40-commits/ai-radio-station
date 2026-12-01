@@ -1,0 +1,13 @@
+.env
+covered.json
+__pycache__/
+research/corpus/
+research/data/
+clips/
+
+# audio stays on disk only; music/CREDITS.txt lists every song and license
+*.mp3
+*.wav
+research/work/
+# research write-ups stay on disk; POSTMORTEM.md tells the story
+research/*.md
